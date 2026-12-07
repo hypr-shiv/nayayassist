@@ -78,22 +78,8 @@ pytest
 
 ---
 
-## 5. Architectural Repository Documentation
 
-| Document | Purpose |
-|---|---|
-| [**PRD.md**](PRD.md) | Product Requirements Document, user personas, and backlog. |
-| [**ARCHITECTURE.md**](ARCHITECTURE.md) | Technical system boundaries, data flow, and invariant map. |
-| [**DESIGN.md**](DESIGN.md) | Anti-AI-slop design system, dual-workbench layout, and CSS tokens. |
-| [**DATABASE.md**](DATABASE.md) | PostgreSQL 16 schema, pgvector hybrid retrieval, and DPDPA retention. |
-| [**AGENTS.md**](AGENTS.md) | Autonomous agent operating rules, coding standards, and PR checklist. |
-| [**PLAN.md**](PLAN.md) | Master phase-by-phase implementation and execution plan. |
-| [**FEATURE.md**](FEATURE.md) | Functional feature specifications and 8 GB RAM hardware calibration. |
-| [**AUTH.md**](AUTH.md) | Passwordless magic links, DPDPA consent modal, and Row-Level Security. |
-| [**MCP.md**](MCP.md) | Model Context Protocol tools, resources, and IDE client integration. |
-| [**INTEGRATION.md**](INTEGRATION.md) | Upstream ingestion webhooks, WhatsApp bot gateway, and Python SDK. |
 
----
 
 ## 6. Model Context Protocol (MCP) Integration
 
